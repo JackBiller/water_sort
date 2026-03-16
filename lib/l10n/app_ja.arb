@@ -1,0 +1,11 @@
+{
+  "@@locale": "ja",
+  "game_title": "ウォーターソートパズル",
+  "level_label": "レベル",
+  "reward_ad_button": "ボトルを追加",
+  "congratulations": "おめでとうございます！",
+  "try_again": "もう一度",
+  "ad_loading": "広告を読み込んでいます...",
+  "level_completed": "レベル{level}をクリアしました！",
+  "next_level": "次へ"
+}

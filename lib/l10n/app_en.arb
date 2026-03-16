@@ -1,0 +1,34 @@
+{
+  "@@locale": "en",
+  "game_title": "Water Sort Puzzle",
+  "@game_title": {"description": "The title of the game"},
+  "level_label": "Level",
+  "@level_label": {"description": "Label for the current game level"},
+  "reward_ad_button": "Get Extra Bottle",
+  "@reward_ad_button": {"description": "Button to watch an ad for an extra bottle"},
+  "congratulations": "Congratulations!",
+  "@congratulations": {"description": "Message shown when the player wins"},
+  "try_again": "Try again",
+  "@try_again": {"description": "Button to restart the level"},
+  "ad_loading": "Loading ad...",
+  "@ad_loading": {"description": "Text shown when an ad is loading"},
+  "level_completed": "You completed Level {level}!",
+  "@level_completed": {
+    "description": "Message shown when a level is finished",
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "next_level": "Next Level",
+  "@next_level": {"description": "Button to go to the next level"},
+  "restart_confirm_title": "Restart Level",
+  "@restart_confirm_title": {"description": "Title for the restart confirmation dialog"},
+  "restart_confirm_message": "Are you sure you want to restart the current level?",
+  "@restart_confirm_message": {"description": "Message for the restart confirmation dialog"},
+  "cancel": "Cancel",
+  "@cancel": {"description": "Generic cancel button text"},
+  "confirm": "Confirm",
+  "@confirm": {"description": "Generic confirm button text"}
+}

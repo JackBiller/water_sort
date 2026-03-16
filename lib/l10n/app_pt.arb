@@ -1,0 +1,15 @@
+{
+  "@@locale": "pt",
+  "game_title": "Water Sort Puzzle",
+  "level_label": "Nível",
+  "reward_ad_button": "Ganhar Frasco Extra",
+  "congratulations": "Parabéns!",
+  "try_again": "Tentar novamente",
+  "ad_loading": "Carregando anúncio...",
+  "level_completed": "Você completou o Nível {level}!",
+  "next_level": "Próximo Nível",
+  "restart_confirm_title": "Reiniciar Nível",
+  "restart_confirm_message": "Tem certeza que deseja reiniciar o nível atual?",
+  "cancel": "Cancelar",
+  "confirm": "Confirmar"
+}

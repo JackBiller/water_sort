@@ -1,0 +1,11 @@
+{
+  "@@locale": "es",
+  "game_title": "Water Sort Puzzle",
+  "level_label": "Nivel",
+  "reward_ad_button": "Conseguir Botella Extra",
+  "congratulations": "¡Felicidades!",
+  "try_again": "Intentarlo de nuevo",
+  "ad_loading": "Cargando anuncio...",
+  "level_completed": "¡Has completado el Nivel {level}!",
+  "next_level": "Siguiente Nivel"
+}
